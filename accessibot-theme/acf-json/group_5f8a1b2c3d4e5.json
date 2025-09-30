@@ -1,0 +1,343 @@
+{
+    "key": "group_5f8a1b2c3d4e5",
+    "title": "AccessiBot Theme Options",
+    "fields": [
+        {
+            "key": "field_hero_section",
+            "label": "Hero Section",
+            "name": "hero_section",
+            "type": "group",
+            "sub_fields": [
+                {
+                    "key": "field_hero_title",
+                    "label": "Hero Title",
+                    "name": "hero_title",
+                    "type": "wysiwyg",
+                    "default_value": "Make Your Website <span class=\"text-indigo-600\">Accessible to Everyone</span>"
+                },
+                {
+                    "key": "field_hero_subtitle",
+                    "label": "Hero Subtitle",
+                    "name": "hero_subtitle",
+                    "type": "textarea",
+                    "default_value": "Our AI-powered Ada widget automatically makes your website compliant with WCAG 2.1, ADA, and Section 508 requirements in minutes."
+                },
+                {
+                    "key": "field_hero_image",
+                    "label": "Hero Image",
+                    "name": "hero_image",
+                    "type": "image"
+                },
+                {
+                    "key": "field_hero_buttons",
+                    "label": "Hero Buttons",
+                    "name": "hero_buttons",
+                    "type": "repeater",
+                    "sub_fields": [
+                        {
+                            "key": "field_hero_button_text",
+                            "label": "Button Text",
+                            "name": "text",
+                            "type": "text"
+                        },
+                        {
+                            "key": "field_hero_button_url",
+                            "label": "Button URL",
+                            "name": "url",
+                            "type": "url"
+                        },
+                        {
+                            "key": "field_hero_button_style",
+                            "label": "Button Style",
+                            "name": "style",
+                            "type": "select",
+                            "choices": {
+                                "bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-md text-center font-medium transition-all": "Primary",
+                                "border border-indigo-600 text-indigo-600 hover:bg-indigo-50 px-6 py-3 rounded-md text-center font-medium transition-all": "Secondary"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "key": "field_features_section",
+            "label": "Features Section",
+            "name": "features_section",
+            "type": "group",
+            "sub_fields": [
+                {
+                    "key": "field_features_title",
+                    "label": "Features Title",
+                    "name": "features_title",
+                    "type": "text",
+                    "default_value": "Powerful Features for Complete Accessibility"
+                },
+                {
+                    "key": "field_features_subtitle",
+                    "label": "Features Subtitle",
+                    "name": "features_subtitle",
+                    "type": "textarea",
+                    "default_value": "Our AI-powered widget continuously scans and adapts your website to ensure compliance with all major accessibility standards."
+                },
+                {
+                    "key": "field_features",
+                    "label": "Features",
+                    "name": "features",
+                    "type": "repeater",
+                    "sub_fields": [
+                        {
+                            "key": "field_feature_icon",
+                            "label": "Feature Icon",
+                            "name": "icon",
+                            "type": "text",
+                            "default_value": "fas fa-robot"
+                        },
+                        {
+                            "key": "field_feature_title",
+                            "label": "Feature Title",
+                            "name": "title",
+                            "type": "text"
+                        },
+                        {
+                            "key": "field_feature_description",
+                            "label": "Feature Description",
+                            "name": "description",
+                            "type": "textarea"
+                        },
+                        {
+                            "key": "field_feature_list",
+                            "label": "Feature List",
+                            "name": "features_list",
+                            "type": "repeater",
+                            "sub_fields": [
+                                {
+                                    "key": "field_feature_item",
+                                    "label": "Feature Item",
+                                    "name": "feature",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "key": "field_pricing_section",
+            "label": "Pricing Section",
+            "name": "pricing_section",
+            "type": "group",
+            "sub_fields": [
+                {
+                    "key": "field_pricing_title",
+                    "label": "Pricing Title",
+                    "name": "pricing_title",
+                    "type": "text",
+                    "default_value": "Simple, Transparent Pricing"
+                },
+                {
+                    "key": "field_pricing_subtitle",
+                    "label": "Pricing Subtitle",
+                    "name": "pricing_subtitle",
+                    "type": "textarea",
+                    "default_value": "Choose the plan that fits your needs. All plans include a 14-day free trial."
+                },
+                {
+                    "key": "field_pricing_plans",
+                    "label": "Pricing Plans",
+                    "name": "pricing_plans",
+                    "type": "repeater",
+                    "sub_fields": [
+                        {
+                            "key": "field_plan_name",
+                            "label": "Plan Name",
+                            "name": "name",
+                            "type": "text"
+                        },
+                        {
+                            "key": "field_plan_description",
+                            "label": "Plan Description",
+                            "name": "description",
+                            "type": "text"
+                        },
+                        {
+                            "key": "field_plan_price",
+                            "label": "Plan Price",
+                            "name": "price",
+                            "type": "number"
+                        },
+                        {
+                            "key": "field_plan_featured",
+                            "label": "Featured Plan",
+                            "name": "featured",
+                            "type": "true_false"
+                        },
+                        {
+                            "key": "field_plan_badge",
+                            "label": "Badge Text",
+                            "name": "badge_text",
+                            "type": "text",
+                            "default_value": "MOST POPULAR"
+                        },
+                        {
+                            "key": "field_plan_features",
+                            "label": "Plan Features",
+                            "name": "features",
+                            "type": "repeater",
+                            "sub_fields": [
+                                {
+                                    "key": "field_plan_feature",
+                                    "label": "Feature",
+                                    "name": "feature",
+                                    "type": "text"
+                                }
+                            ]
+                        },
+                        {
+                            "key": "field_plan_button_text",
+                            "label": "Button Text",
+                            "name": "button_text",
+                            "type": "text",
+                            "default_value": "Start Free Trial"
+                        },
+                        {
+                            "key": "field_plan_button_url",
+                            "label": "Button URL",
+                            "name": "button_url",
+                            "type": "url"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "key": "field_testimonials_section",
+            "label": "Testimonials Section",
+            "name": "testimonials_section",
+            "type": "group",
+            "sub_fields": [
+                {
+                    "key": "field_testimonials_title",
+                    "label": "Testimonials Title",
+                    "name": "testimonials_title",
+                    "type": "text",
+                    "default_value": "What Our Customers Say"
+                },
+                {
+                    "key": "field_testimonials_subtitle",
+                    "label": "Testimonials Subtitle",
+                    "name": "testimonials_subtitle",
+                    "type": "textarea",
+                    "default_value": "Join thousands of satisfied customers who have made their websites accessible with AccessiBot."
+                },
+                {
+                    "key": "field_testimonials",
+                    "label": "Testimonials",
+                    "name": "testimonials",
+                    "type": "repeater",
+                    "sub_fields": [
+                        {
+                            "key": "field_testimonial_text",
+                            "label": "Testimonial",
+                            "name": "testimonial",
+                            "type": "textarea"
+                        },
+                        {
+                            "key": "field_testimonial_name",
+                            "label": "Customer Name",
+                            "name": "name",
+                            "type": "text"
+                        },
+                        {
+                            "key": "field_testimonial_position",
+                            "label": "Position",
+                            "name": "position",
+                            "type": "text"
+                        },
+                        {
+                            "key": "field_testimonial_company",
+                            "label": "Company",
+                            "name": "company",
+                            "type": "text"
+                        },
+                        {
+                            "key": "field_testimonial_avatar",
+                            "label": "Avatar",
+                            "name": "avatar",
+                            "type": "image"
+                        },
+                        {
+                            "key": "field_testimonial_rating",
+                            "label": "Rating",
+                            "name": "rating",
+                            "type": "number",
+                            "default_value": 5,
+                            "min": 1,
+                            "max": 5
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "key": "field_faq_section",
+            "label": "FAQ Section",
+            "name": "faq_section",
+            "type": "group",
+            "sub_fields": [
+                {
+                    "key": "field_faq_title",
+                    "label": "FAQ Title",
+                    "name": "faq_title",
+                    "type": "text",
+                    "default_value": "Frequently Asked Questions"
+                },
+                {
+                    "key": "field_faq_subtitle",
+                    "label": "FAQ Subtitle",
+                    "name": "faq_subtitle",
+                    "type": "textarea",
+                    "default_value": "Everything you need to know about AccessiBot and web accessibility."
+                },
+                {
+                    "key": "field_faqs",
+                    "label": "FAQs",
+                    "name": "faqs",
+                    "type": "repeater",
+                    "sub_fields": [
+                        {
+                            "key": "field_faq_question",
+                            "label": "Question",
+                            "name": "question",
+                            "type": "text"
+                        },
+                        {
+                            "key": "field_faq_answer",
+                            "label": "Answer",
+                            "name": "answer",
+                            "type": "textarea"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "accessibot-options"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Main theme options for AccessiBot"
+}
